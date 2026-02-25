@@ -12,3 +12,4 @@ elif espacio_libre_gb >= 10 and espacio_libre_gb <= 50:
 
 else:
   print("El espacio libre en disco es adecuado")
+  
